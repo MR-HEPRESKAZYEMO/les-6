@@ -1,4 +1,4 @@
-class ZeroPoints(BaseException):
+'''class ZeroPoints(BaseException):
     def __str__(self):
         return 'Не можна додати 0 балів'
 
@@ -20,4 +20,16 @@ except ZeroPoints as e:
     print('Помилка через додавання 0 балів!')
 except BaseException as e:
     print('Якась певна помилка!')
+'''
+
+words = ['apple',  'banana', 'avokado', 'tomato']
+try:
+    index = int(input('Введіть індекс:'))
+    word = words[index]
+    print('Слово за індексом', index, ':', word)
+except IndexError:
+    print('Помилка: Вказаний індекс перевищує довжину списка.')
+except ValueError:
+    print('Помилка: Введений індекс не є чилом')
+
 
